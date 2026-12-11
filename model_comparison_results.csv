@@ -1,0 +1,5 @@
+Model,Accuracy,Malignant Recall
+Logistic Regression,98.25,97.62
+Decision Tree,91.23,92.86
+Random Forest,95.61,92.86
+SVM,98.25,97.62
