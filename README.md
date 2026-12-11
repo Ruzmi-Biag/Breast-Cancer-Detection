@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Breast Cancer Detection Using Machine Learning
 
 ## Project Overview
@@ -69,3 +70,13 @@ This project is developed for educational purposes only. It is not a medical dia
 
 ## Author
 Bibi Aiyesha Ruzmi Belgaum
+=======
+# Breast-Cancer-Detection
+Breast Cancer Detection using Machine Learning and Streamlit.
+>>>>>>> 1c0a3d5712936002bf3318e6749c2aaf8f93a099
+
+<<<<<<< HEAD
+Your local README content
+=======
+GitHub README content
+>>>>>>> ...
